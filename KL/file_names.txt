@@ -1,0 +1,6 @@
+VRP_OKVED2_s_2016.xlsx: vrp_per_capita.xlsx
+Urov_10subg.xlsx: median_income_regions.xlsx
+23110000100040200001_Численность_постоянного_населения_в_среднем_за_год.xlsx: population_regions.xlsx
+s_prs_2024.xlsx: unemployment_regions.xlsx
+Invest_Dusha_2024.xlsx: invest_per_capita.xlsx
+Oborot_dusha_2024.xlsx: retail_trade_per_capita.xlsx
